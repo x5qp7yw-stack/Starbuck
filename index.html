@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon - Gotta Catch 'Em All!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Pokémon</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#featured" class="nav-link">Featured</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#start" class="nav-link">Get Started</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to the World of Pokémon!</h1>
+            <p class="hero-subtitle">Embark on an incredible adventure where you'll discover, train, and battle amazing creatures</p>
+            <button class="cta-button">Start Your Journey</button>
+        </div>
+        <div class="hero-image">
+            <div class="pokeball-container">
+                <div class="pokeball">
+                    <div class="pokeball-top"></div>
+                    <div class="pokeball-center"></div>
+                    <div class="pokeball-bottom"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">What is Pokémon?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Pokémon are creatures of all shapes and sizes who live in the wild or alongside humans. For the most part, Pokémon do not speak except to utter their names. Pokémon are raised and commanded by their owners (called "Trainers").</p>
+                    <p>During their adventures, Pokémon grow and level up, becoming stronger and sometimes even evolving into new Pokémon. With the help of their Pokémon, Trainers battle other Trainers to test their skills and strengthen their bonds with their Pokémon partners.</p>
+                    <p>The world of Pokémon is vast and full of wonder, with hundreds of different species to discover, train, and befriend. Each Pokémon has unique abilities, characteristics, and evolutionary paths.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>1000+</h3>
+                        <p>Pokémon Species</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>18</h3>
+                        <p>Different Types</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>25+</h3>
+                        <p>Years of Adventure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Pokemon Section -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Pokémon</h2>
+            <div class="pokemon-grid">
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite pikachu"></div>
+                    </div>
+                    <h3>Pikachu</h3>
+                    <p class="pokemon-type">Electric</p>
+                    <p class="pokemon-description">The famous mouse Pokémon known for its electric abilities and loyalty to its Trainer.</p>
+                </div>
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite charizard"></div>
+                    </div>
+                    <h3>Charizard</h3>
+                    <p class="pokemon-type">Fire/Flying</p>
+                    <p class="pokemon-description">A powerful dragon-like Pokémon that breathes intense flames and can fly at high speeds.</p>
+                </div>
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite bulbasaur"></div>
+                    </div>
+                    <h3>Bulbasaur</h3>
+                    <p class="pokemon-type">Grass/Poison</p>
+                    <p class="pokemon-description">A seed Pokémon that carries a plant on its back from birth, which grows as it does.</p>
+                </div>
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite squirtle"></div>
+                    </div>
+                    <h3>Squirtle</h3>
+                    <p class="pokemon-type">Water</p>
+                    <p class="pokemon-description">A tiny turtle Pokémon that can withdraw into its shell and shoot water at opponents.</p>
+                </div>
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite mewtwo"></div>
+                    </div>
+                    <h3>Mewtwo</h3>
+                    <p class="pokemon-type">Psychic</p>
+                    <p class="pokemon-description">A legendary Pokémon created through genetic engineering, possessing incredible psychic powers.</p>
+                </div>
+                <div class="pokemon-card">
+                    <div class="pokemon-image">
+                        <div class="pokemon-sprite eevee"></div>
+                    </div>
+                    <h3>Eevee</h3>
+                    <p class="pokemon-type">Normal</p>
+                    <p class="pokemon-description">A unique Pokémon with unstable genetic makeup, allowing it to evolve into many different forms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="start" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Begin Your Adventure?</h2>
+                <p>Join millions of Trainers worldwide in the ultimate Pokémon experience!</p>
+                <div class="cta-buttons">
+                    <button class="cta-button primary">Start Playing</button>
+                    <button class="cta-button secondary">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pokémon</h3>
+                    <p>Gotta Catch 'Em All!</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#featured">Featured</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pokémon Landing Page. Educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
